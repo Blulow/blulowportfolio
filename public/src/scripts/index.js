@@ -36,6 +36,7 @@ let expanded = false;
 const expandVidBtn = document.querySelector(".expand-video");
 const expandVidImg = expandVidBtn.children[0];
 
+const introVidTitle = document.querySelector(".intro-vid-container h1");
 const introVid = document.querySelector(".intro-vid-container");
 const introVidMarker = document.querySelector("#intro-vid-container-marker");
 const navbar = document.querySelector("#navbar");
@@ -46,6 +47,7 @@ expandVidBtn.addEventListener("click", () => {
     if (expanded) {
         introVid.style.height = "70vh";
         introVidMarker.style.height = `${window.innerHeight * 0.7 - navbar.clientHeight}px`;
+        introVidTitle.style.opacity = 1;
         expandVidImg.src = "assets/images/expand-video.png";
         expandVidImg.alt = "Expand Video";
         expandVidImg.title = "Expand Video";
@@ -53,6 +55,7 @@ expandVidBtn.addEventListener("click", () => {
     } else {
         introVid.style.height = "100vh";
         introVidMarker.style.height = `${window.innerHeight - navbar.clientHeight}px`;
+        introVidTitle.style.opacity = 0;
         expandVidImg.src = "assets/images/shrink-video.png";
         expandVidImg.alt = "Shrink Video";
         expandVidImg.title = "Shrink Video";
