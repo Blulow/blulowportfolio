@@ -4,4 +4,4 @@ If you don’t already know, this project is going to be a 3D modeling software.
 
 As for the libraries used, I will be using the native Win32 API and OpenGL. The Win32 API is for me to understand more about the lower level side of window creation and actions. Whereas, I chose OpenGL instead of something like Vulkan because it would give me a more smooth curve of learning while making sure that I can get low level knowledge of graphics programming.
 
-After thinking about everything, I wanted to design a structure in order to work on the software step by step, but I have never done anything like this, so I was sort of taking a shot in the dark here. So my plan was just to wing it, probably only make a plan when I have a much better idea what I’m supposed to do.
+After thinking about everything, I wanted to design a structure in order to work on the software step by step, but I have never done anything like this, so I was sort of taking a shot in the dark here. So my plan was just to wing it, make a working thing out first, probably only put some structure and make a plan when I have a much better idea what I’m supposed to do.

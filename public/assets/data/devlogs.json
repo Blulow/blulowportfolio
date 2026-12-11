@@ -1,7 +1,7 @@
 [
     {
         "id": "devlog1",
-        "title": "Devlog #1",
+        "title": "#1 - Starting considerations",
         "description": "The first devlog of this project! Here, I talk about why I wanted to do this and stuff I considered before starting.",
         "coverImage": "assets/images/logo.png",
         "coverAlt": "Image Alt",
@@ -10,8 +10,8 @@
     },
     {
         "id": "devlog2",
-        "title": "Devlog #2",
-        "description": "The beginning of production of the project.",
+        "title": "#2 - Window and Renderer",
+        "description": "The beginning of production of the project. I will be starting with making out the basic stuff and try to put some structure around it.",
         "coverImage": "assets/images/logo.png",
         "coverAlt": "Image Alt",
         "content": "assets/data/devlog-blogs/devlog-2.md",
@@ -19,8 +19,8 @@
     },
     {
         "id": "devlog3",
-        "title": "Devlog #3",
-        "description": "Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit",
+        "title": "#3 - Adding mesh structures",
+        "description": "Starting to add meshes, geometry, and materials, the framework and rendering out.",
         "coverImage": "assets/images/logo.png",
         "coverAlt": "Image Alt",
         "content": "assets/data/devlog-blogs/devlog-3.md",
