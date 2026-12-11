@@ -53,6 +53,32 @@ class Blog extends HTMLElement {
                     border-left: 0.5rem solid #00000088;
                 }
 
+                code {
+                    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+                    font-size: 0.9em;
+                    background-color: #2d2d2dad;
+                    color: #ffdf3e;
+                    padding: 0.2em 0.4em;
+                    border-radius: 4px;
+                }
+
+                pre {
+                    background-color: #2d2d2d;
+                    color: #ffffff;
+                    padding: 1rem 1.25rem;
+                    border-radius: 8px;
+                    overflow-x: auto;
+                    margin: 1.5rem 0;
+                }
+
+                pre code {
+                    background-color: transparent;
+                    color: inherit;
+                    padding: 0;
+                    font-size: 0.875rem;
+                    border-radius: 0;
+                }
+
                 .hl-text {
                     color: var(--x-content-hl-text-col);
                 }
