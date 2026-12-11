@@ -144,6 +144,6 @@ void Renderer::render() {
     SwapBuffers(G_APPPROP.getHDC());
 }
 ```
-![Black triangle on a grey background](../../images/devlog-images/img-d3-1.png "Black triangle on a grey background");
+![Black triangle on a grey background](/assets/images/devlog-images/img-d3-1.png "Black triangle on a grey background")
 
 And that's it, but I learned that there can be multiple VBO and VAOs and I need to apply them to be used optimally, and I should also make shader program a different thing rather than being a part of `Material`. Which would be the focus on the next few devlogs!
